@@ -37,9 +37,7 @@
 
 ### 📊 Linguagens mais usadas
 
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=wiltongustavo&layout=compact&theme=github_dark&hide_border=true" alt="Linguagens mais usadas" />
-</p>
+![Linguagens mais usadas](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=wiltongustavo&theme=github_dark)
 
 ---
 
