@@ -35,6 +35,14 @@
 
 ---
 
+### 📊 Linguagens mais usadas
+
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=wiltongustavo&layout=compact&theme=github_dark&hide_border=true" alt="Linguagens mais usadas" />
+</p>
+
+---
+
 ### 📌 Projetos em Destaque
 - **Sistema de Gestão para Oficina Mecânica** — Aplicação full-stack em **Angular + Spring Boot** com MySQL, Flyway, fluxo completo de ordens de serviço e pagamentos via Mercado Pago.
 - **API de Cadastro de Clientes (`api-customer-registry`)** — API REST desenvolvida com **Spring Boot** e **MongoDB**, containerizada e publicada na Railway.
